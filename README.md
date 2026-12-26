@@ -31,3 +31,7 @@ Without `aplay` the tree blinks silently.
 - Tune: "Shchedryk", known as "Carol of the Bells", by Mykola Leontovych.
   The notes were transcribed from the score in the
   [Wikipedia article](https://en.wikipedia.org/wiki/Shchedryk_(song)).
+
+## License
+
+[MIT](LICENSE). The original tree is by Víctor Duarte Melo, published here with his permission.
