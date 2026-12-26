@@ -1,0 +1,63 @@
++======================================================================+
+|                                                                      |
+|                     __  ____  __    _    ____                        |
+|                     \ \/ /  \/  |  / \  / ___|                       |
+|                      \  /| |\/| | / _ \ \___ \                       |
+|                      /  \| |  | |/ ___ \ ___) |                      |
+|                     /_/\_\_|  |_/_/   \_\____/                       |
+|                                                                      |
+|                   . . . w i t h   m u s i c . . .                    |
+|                                                                      |
++======================================================================+
+|                                                                      |
+|                                  *                                   |
+|                                 ^^^                                  |
+|                                ^&^^^                                 |
+|                               ^^^^^^^                                |
+|                              ^^^^^^+^^                               |
+|                             ^^&^^^^^^^^                              |
+|                            ^^^^^^^^^^^^^                             |
+|                           ^^^^o^^^^^^^^&^                            |
+|                          &^^^^^^+^^^^^^o^^                           |
+|                         ^&&^^^^o^^^o+^^^^+^                          |
+|                        ^^^^^^^&+^@+^^^^^^+^@                         |
+|                       ^^^@+^^^^^^^^^@^^^^&^^&                        |
+|                      #########################                       |
+|                                  II                                  |
+|                                                                      |
+| --[ RELEASE INFO ]-------------------------------------------------- |
+|                                                                      |
+|   File..........: xmas-w-music                                       |
+|   Size..........: 1021 bytes, music included                         |
+|   Type..........: x86-64 Linux ELF, no libc, no linker               |
+|   Built with....: flat assembler 1.73.32                             |
+|   Sound.........: 8 bit, 8 kHz, mono, computed at startup            |
+|   Runtime.......: 30.72 seconds                                      |
+|   Needs.........: a terminal, aplay and speakers                     |
+|                                                                      |
+| --[ WHAT YOU GET ]-------------------------------------------------- |
+|                                                                      |
+|   * square wave lead, hopping bass, sleigh bells and echo            |
+|   * the whole score in 92 bytes                                      |
+|   * four notes in the motif, four kinds of ornaments:                |
+|     every note lights up its own kind                                |
+|   * the star marks the downbeat, the last bar lights everything      |
+|                                                                      |
+| --[ INSTALL ]------------------------------------------------------- |
+|                                                                      |
+|   $ fasm xmas-w-music.asm xmas-w-music                               |
+|   $ chmod +x xmas-w-music                                            |
+|   $ ./xmas-w-music                                                   |
+|                                                                      |
+| --[ CREDITS ]------------------------------------------------------- |
+|                                                                      |
+|   Original tree : Víctor Duarte Melo (571 bytes, silent)             |
+|   Tune          : "Shchedryk", Mykola Leontovych                     |
+|                                                                      |
+| --[ NOTE ]---------------------------------------------------------- |
+|                                                                      |
+|   This text file is several times bigger than the program.           |
+|                                                                      |
++======================================================================+
+|                 MERRY CHRISTMAS AND HAPPY HOLIDAYS !                 |
++======================================================================+

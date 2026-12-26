@@ -1,0 +1,9 @@
+# allow-list: deny everything, then name what belongs here
+*
+!.gitignore
+!README.md
+!LICENSE
+!FILE_ID.DIZ
+!xmas-w-music.asm
+!xmas-w-music.nfo
+!screenshot.png
